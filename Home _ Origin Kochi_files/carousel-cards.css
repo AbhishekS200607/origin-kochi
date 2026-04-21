@@ -1,0 +1,55 @@
+/* ── Tarot Card Carousel ── */
+
+/* Reset the bad global override only for carousel images */
+.loop-carousel img {
+  width: 420px !important;
+  max-width: 420px !important;
+  height: 320px !important;
+  object-fit: cover !important;
+  display: block !important;
+}
+
+/* List items */
+.loop-carousel ul li {
+  margin-left: 1.2rem !important;
+  width: 420px !important;
+  flex-shrink: 0 !important;
+  list-style: none !important;
+}
+
+/* Card container */
+.loop-carousel ul li .field-image {
+  width: 420px !important;
+  height: 320px !important;
+  min-width: 420px !important;
+  max-width: 420px !important;
+  min-height: 320px !important;
+  max-height: 320px !important;
+  overflow: hidden !important;
+  border-radius: 16px !important;
+  box-shadow: 0 6px 24px rgba(43, 26, 18, 0.15) !important;
+  background-color: #efdacc !important;
+  transition: transform 300ms ease, box-shadow 300ms ease !important;
+  display: block !important;
+}
+
+/* Hover lift */
+.loop-carousel ul li .field-image:hover {
+  transform: translateY(-6px) !important;
+  box-shadow: 0 14px 32px rgba(43, 26, 18, 0.25) !important;
+}
+
+/* Image inside card */
+.loop-carousel ul li .field-image img,
+.loop-carousel ul li .field-image picture img,
+.loop-carousel li img {
+  width: 420px !important;
+  height: 320px !important;
+  max-width: 420px !important;
+  min-width: 420px !important;
+  max-height: 320px !important;
+  min-height: 320px !important;
+  object-fit: cover !important;
+  display: block !important;
+  border-radius: 16px !important;
+}
